@@ -9,6 +9,8 @@ away, or leave it empty.
 
 ## Setup assistant
 
+<img src="https://raw.githubusercontent.com/m3m0rex/ha_smartlists/main/docs/images/setup-assistant.svg" alt="Setup assistant – notation step" width="460">
+
 When an admin opens SmartLists for the first time (sidebar page or card), a short assistant appears.
 Right after adding the integration, the success message also has a link **Open the setup assistant**, and
 *Settings → Devices & services → SmartLists → Configure → Setup assistant* links to it any time
@@ -59,7 +61,7 @@ taken over from the app are linked to the app's device ("via").
 
 | Field | Meaning |
 |---|---|
-| Lists to combine | any to-do lists (Shopping List, Local To-do, Google Tasks, Bring!, CalDAV, …) |
+| Lists to combine | any to-do lists (Shopping List, Local To-do, Google Tasks, Bring!, CalDAV, own SmartLists lists, …) – but not other combined lists |
 | Default list for new items | where items added to the combined list go; empty = adding disabled |
 | Checking off affects | *source list* (bidirectional) or *this combined list only* (sources stay untouched) |
 | Show source in item name | `Milk · Anna`, `[Anna] Milk` or hidden (HA's own to-do view) |
