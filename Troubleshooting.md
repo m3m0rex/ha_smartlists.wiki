@@ -10,7 +10,7 @@ An older copy of the card is loaded as a dashboard resource. Remove `smartlists`
 browser console (F12) shows `SmartLists <version>`; the card's gear menu shows the versions and warns
 when the card is outdated.
 
-**My phone does not appear under "Connected devices"**
+**My device does not appear under "Connected devices"**
 - The integration must be 1.7.0 or newer (*Settings → Devices & services → SmartLists*).
 - The app must be a build that includes device registration, and paired: *App → Settings →
   Connection → SmartLists integration* must say "Paired". Tap *Sync*.
@@ -26,3 +26,11 @@ HACS loads icons from its own catalogue; the integration's own icon shows on the
 **Push rejected: "refusing to allow an OAuth App to create or update workflow"** (developers)
 Use a token with the *workflow* permission, e.g.
 `git -c credential.helper= push https://github.com/m3m0rex/ha_smartlists.git main`.
+
+## Diagnostics and repairs
+
+- *Settings → Devices & services → SmartLists → ⋮ → Download diagnostics* creates a file with version,
+  settings and counters – no item texts, tokens, link keys or user names. Attach it to bug reports.
+- SmartLists reports problems under *Settings → Repairs*: a combined list whose source list no longer
+  exists, and devices with the app that have not synced for 30 days. Share links of deleted lists are
+  removed automatically.
