@@ -8,8 +8,9 @@ included in SmartLists 4.0 and also runs **without SmartLists** – then it is i
 
 ## What you need
 
-At least one sensor with a list of offers in an attribute, e.g. from FaserF's integrations for REWE, EDEKA, Lidl,
-ALDI or Norma. Your own REST, template or scrape sensors work as well.
+At least one sensor with a list of offers in an attribute, e.g. from the integrations by
+[FaserF](https://github.com/FaserF) for REWE, EDEKA, Lidl, ALDI and Norma ([all projects](https://hassio-addons.fabiseitz.de/)). Any other sensor with such a list works
+too. Your own REST, template or scrape sensors work as well.
 
 ## Set up
 
@@ -34,14 +35,14 @@ The card speaks German, English, French, Spanish, Italian and Polish and follows
 | `sources` | `auto` | `auto`, or a list of sources (see below) |
 | `match` | `word` | `word` (butter ≠ butter biscuit), `exact`, `part` |
 | `default_tab` | `list` | `list`, `all` or `watch` |
-| `list_view` | `chips` | "My list": `chips` (prices side by side, a table on wide cards) or `rows` |
+| `list_view` | `chips` | "My list": `chips` (prices side by side), `rows` (one offer per row), `compact` (one line per item) or `table` (stores as columns) – switchable in the card |
 | `all_view` | `tiles` | "All offers" as `tiles` or as a `list` with small images |
 | `show_images` | `true` | Product images |
 | `compact` | `false` | Compact rows |
 | `show_unit_price` | `true` | Unit price (€/kg, €/l) |
 | `show_valid_until` | `true` | "until 21.11." |
 | `hide_without_offer` | `false` | Hide list items without an offer |
-| `max_per_store` | `12` | Offers per store before "all →" |
+| `max_per_store` | `10` | Offers per store before "all →" (1–20) |
 | `currency` | `EUR` | ISO currency code |
 | `currency_symbol` | – | Own symbol instead of `currency`, e.g. `₺` |
 | `watch` | – | Watch list: fixed products, e.g. `[coffee, Nutella]` |

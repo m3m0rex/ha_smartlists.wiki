@@ -10,8 +10,9 @@ Beispielen auf.
 
 ## Voraussetzung
 
-Mindestens ein Sensor mit einer Angebotsliste in einem Attribut, z. B. aus den Integrationen von FaserF für REWE,
-EDEKA, Lidl, ALDI oder Norma. Eigene REST-, Template- oder Scrape-Sensoren gehen ebenso.
+Mindestens ein Sensor mit einer Angebotsliste in einem Attribut, z. B. aus den Integrationen von
+[FaserF](https://github.com/FaserF) für REWE, EDEKA, Lidl, ALDI und Norma ([alle Projekte](https://hassio-addons.fabiseitz.de/)). Jeder andere Sensor mit einer solchen
+Liste geht ebenso. Eigene REST-, Template- oder Scrape-Sensoren gehen ebenso.
 
 ## Einrichten
 
@@ -37,14 +38,14 @@ von Home Assistant.
 | `sources` | `auto` | `auto` oder eine Liste von Quellen (siehe unten) |
 | `match` | `word` | `word` (Butter ≠ Butterkeks), `exact`, `part` |
 | `default_tab` | `list` | `list`, `all` oder `watch` |
-| `list_view` | `chips` | „Meine Liste“: `chips` (Preise nebeneinander, auf breiten Karten eine Tabelle) oder `rows` |
+| `list_view` | `chips` | „Meine Liste“: `chips` (Preise nebeneinander), `rows` (ein Angebot je Zeile), `compact` (eine Zeile je Artikel) oder `table` (Märkte als Spalten) – in der Karte umschaltbar |
 | `all_view` | `tiles` | „Alle Angebote“ als `tiles` (Kacheln) oder `list` (Liste mit kleinen Bildern) |
 | `show_images` | `true` | Produktbilder |
 | `compact` | `false` | kompakte Zeilen |
 | `show_unit_price` | `true` | Grundpreis (€/kg, €/l) |
 | `show_valid_until` | `true` | „bis 21.11.“ |
 | `hide_without_offer` | `false` | Artikel ohne Angebot ausblenden |
-| `max_per_store` | `12` | Angebote je Markt, bevor „alle →“ erscheint |
+| `max_per_store` | `10` | Angebote je Markt, bevor „alle →“ erscheint (1–20) |
 | `currency` | `EUR` | ISO-Code der Währung |
 | `currency_symbol` | – | eigenes Symbol statt `currency`, z. B. `₺` |
 | `watch` | – | Merkliste: feste Produkte, z. B. `[Kaffee, Nutella]` |
